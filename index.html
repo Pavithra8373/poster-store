@@ -5,46 +5,90 @@
 <title>Poster Store</title>
 <link rel="stylesheet" href="style.css">
 <script defer src="script.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
-<header>
-<h2>POSTERIZED</h2>
-<nav>
-<a href="#">Shop</a>
-<a href="#">Collections</a>
-<a href="#">Contact</a>
-<a href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a>
-</nav>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container">
+    <h1 class="logo">POSTERIZED</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#best-sellers">Best Sellers</a>
+      <a href="#new-arrivals">New Arrivals</a>
+      <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </div>
 </header>
-<section class="hero">
-<div>
-<h1>Minimal Wall Posters</h1>
-<p>Premium posters for modern homes</p>
-<button>Shop Now</button>
-</div>
+
+<!-- HERO -->
+<section class="hero-section">
+  <div class="hero-content">
+    <h2>Premium Wall Posters</h2>
+    <p>Craft your space with artistic posters for every vibe</p>
+    <button>Explore Collection</button>
+  </div>
 </section>
-<section class="products">
-<h2>Best Sellers</h2>
-<div class="grid">
-<div class="card">
-<h3>Abstract Art</h3>
-<p>₹499</p>
-<button onclick="addToCart('Abstract Art',499)">Add to Cart</button>
-</div>
-<div class="card">
-<h3>Anime Poster</h3>
-<p>₹599</p>
-<button onclick="addToCart('Anime Poster',599)">Add to Cart</button>
-</div>
-<div class="card">
-<h3>Motivation Quote</h3>
-<p>₹399</p>
-<button onclick="addToCart('Motivation Quote',399)">Add to Cart</button>
-</div>
-</div>
+
+<!-- BEST SELLERS -->
+<section id="best-sellers" class="products-section">
+  <h2>Best Selling Posters</h2>
+  <div class="product-grid">
+    <!-- Product Card Template -->
+    <div class="product-card">
+      <div class="product-image sale">Sale</div>
+      <img src="images/p1.jpg" alt="Poster 1">
+      <h3>Abstract Poster</h3>
+      <p class="price">₹499 <span class="old-price">₹999</span></p>
+      <button onclick="addToCart('Abstract Poster',499)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/p2.jpg" alt="Poster 2">
+      <h3>Anime Poster</h3>
+      <p class="price">₹599</p>
+      <button onclick="addToCart('Anime Poster',599)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/p3.jpg" alt="Poster 3">
+      <h3>Motivational Art</h3>
+      <p class="price">₹399</p>
+      <button onclick="addToCart('Motivational Art',399)">Add to Cart</button>
+    </div>
+  </div>
 </section>
-<footer>
-<p>© 2025 Posterized Store</p>
+
+<!-- NEW ARRIVALS -->
+<section id="new-arrivals" class="products-section">
+  <h2>New Arrivals</h2>
+  <div class="product-grid">
+    <div class="product-card">
+      <img src="images/p4.jpg" alt="Poster 4">
+      <h3>Modern Poster</h3>
+      <p class="price">₹549</p>
+      <button onclick="addToCart('Modern Poster',549)">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="images/p5.jpg" alt="Poster 5">
+      <h3>Artistic Print</h3>
+      <p class="price">₹649</p>
+      <button onclick="addToCart('Artistic Print',649)">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="images/p6.jpg" alt="Poster 6">
+      <h3>Vintage Poster</h3>
+      <p class="price">₹739</p>
+      <button onclick="addToCart('Vintage Poster',739)">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <p>© 2025 Posterized Store</p>
 </footer>
+
 </body>
 </html>
