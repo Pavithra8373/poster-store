@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Poster Store</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<header>
+<h2>POSTERIZED</h2>
+<nav>
+<a href="#">Shop</a>
+<a href="#">Collections</a>
+<a href="#">Contact</a>
+<a href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a>
+</nav>
+</header>
+<section class="hero">
+<div>
+<h1>Minimal Wall Posters</h1>
+<p>Premium posters for modern homes</p>
+<button>Shop Now</button>
+</div>
+</section>
+<section class="products">
+<h2>Best Sellers</h2>
+<div class="grid">
+<div class="card">
+<h3>Abstract Art</h3>
+<p>₹499</p>
+<button onclick="addToCart('Abstract Art',499)">Add to Cart</button>
+</div>
+<div class="card">
+<h3>Anime Poster</h3>
+<p>₹599</p>
+<button onclick="addToCart('Anime Poster',599)">Add to Cart</button>
+</div>
+<div class="card">
+<h3>Motivation Quote</h3>
+<p>₹399</p>
+<button onclick="addToCart('Motivation Quote',399)">Add to Cart</button>
+</div>
+</div>
+</section>
+<footer>
+<p>© 2025 Posterized Store</p>
+</footer>
+</body>
+</html>
